@@ -57,4 +57,4 @@ Nothing yet.
 - 2026-12-15: all three round-2 title cards in `series/so-you-want-to/boards/title_card_board_v5.png` (A The audition number, B The playbill, C The ticket). Tami: "Still not me".
   - What this rules out: her website's design language (Cormorant Garamond + script word + paper grain) does not carry over to her video look by default. Do not design another round without visual references from Tami.
 - Round 1 note:
-  - Claude's read, not Tami's words: they were generic poster layouts (heavy condensed sans, gradient, pill chip) made with no reference to her own design language. Start from her site's look instead: cream paper with grain, colour blocks, Cormorant Garamond headlines with one script word, tilted numbered cards, tracked-caps labels.
+  - Claude's read, not Tami's words: they were generic poster layouts (heavy condensed sans, gradient, pill chip) made with no visual reference from her. (Claude then tried her site's look in round 2, and that was rejected too.)
