@@ -14,7 +14,21 @@ None named yet. Asked on 2026-12-15; Tami confirmed the description above withou
 
 ## References
 
-None yet. Each reference gets a folder in `references/` and a line here on what to take from it.
+Sent by Tami on 2026-12-15. None studied yet: the cloud machine could not download them, so the cuts, text and sound are still unknown.
+
+- https://www.instagram.com/reel/Dg8y0A-Kp-A/
+- https://www.instagram.com/reel/Dg2lK3OI8HG/
+- https://www.instagram.com/reel/Dg8YqUJSYIw/
+- https://www.instagram.com/reel/Dg-GQNrCp6S/ (Tami: "I also like this video especially the use of color")
+
+## Colour
+
+- PANTONE 17-3938 Very Peri (2022 colour of the year). On screen: `#6667AB`. Tami: "i'd ideally use" this.
+
+## Series
+
+- "So you want to land your first LinkedIn brand partnership". Needs a visual style that clearly marks it as its own series, possibly in the spirit of a talent-show title ("So You Think You Can Dance"). Take the energy only, not that show's logo or artwork.
+- Title-card directions shown 2026-12-15: `series/so-you-want-to/boards/title_card_board_v3.png` (A Stage, B Marquee, C Paper). No pick yet.
 
 ## Fonts
 
