@@ -28,7 +28,8 @@ Sent by Tami on 2026-12-15. None studied yet: the cloud machine could not downlo
 ## Series
 
 - "So you want to land your first LinkedIn brand partnership". Needs a visual style that clearly marks it as its own series, possibly in the spirit of a talent-show title ("So You Think You Can Dance"). Take the energy only, not that show's logo or artwork.
-- Title-card directions shown 2026-12-15: `series/so-you-want-to/boards/title_card_board_v3.png` (A Stage, B Marquee, C Paper). No pick yet.
+- Title-card directions shown 2026-12-15: `series/so-you-want-to/boards/title_card_board_v3.png` (A Stage, B Marquee, C Paper). All three rejected.
+- Round 2 shown 2026-12-15, built from her site's design language: `series/so-you-want-to/boards/title_card_board_v5.png` (A The audition number, B The playbill, C The ticket). No pick yet.
 
 ## Fonts
 
@@ -52,4 +53,5 @@ Nothing yet.
 
 ## Rejected
 
-Nothing yet.
+- 2026-12-15: all three title-card directions in `series/so-you-want-to/boards/title_card_board_v3.png` (A Stage, B Marquee, C Paper). Tami: "NONE OF THESE - THESE ARE SO boring - not me at all".
+  - Claude's read, not Tami's words: they were generic poster layouts (heavy condensed sans, gradient, pill chip) made with no reference to her own design language. Start from her site's look instead: cream paper with grain, colour blocks, Cormorant Garamond headlines with one script word, tilted numbered cards, tracked-caps labels.
