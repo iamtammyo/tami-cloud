@@ -28,6 +28,7 @@ Sent by Tami on 2026-12-15. None studied yet: the cloud machine could not downlo
 ## Series
 
 - "So you want to land your first LinkedIn brand partnership". Needs a visual style that clearly marks it as its own series, possibly in the spirit of a talent-show title ("So You Think You Can Dance"). Take the energy only, not that show's logo or artwork.
+- Tami, 2026-12-15: "Keep in mind that this will go on a video". The series style has to sit on top of her footage and work in motion. Both rejected rounds were flat poster cards with no footage in them, so mock up future options on a real frame of her video.
 - Title-card directions shown 2026-12-15: `series/so-you-want-to/boards/title_card_board_v3.png` (A Stage, B Marquee, C Paper). All three rejected.
 - Round 2 shown 2026-12-15, built from her site's design language: `series/so-you-want-to/boards/title_card_board_v5.png` (A The audition number, B The playbill, C The ticket). All three rejected.
 
