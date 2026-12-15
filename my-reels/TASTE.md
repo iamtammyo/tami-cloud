@@ -4,11 +4,13 @@ This file grows every time Tami approves or rejects something. Nothing goes in h
 
 ## Who I am and who I make this for
 
-Not answered yet.
+I'm Tami, a content strategist, writer and creator. I work at Buffer and I'm moving into commercial photography. I make videos for early-to-mid career professionals who care about personal branding, remote work and the creator economy.
+
+(Confirmed by Tami, 2026-12-15.)
 
 ## Words I never want used
 
-Not answered yet.
+None named yet. Asked on 2026-12-15; Tami confirmed the description above without listing any.
 
 ## References
 
