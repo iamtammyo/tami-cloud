@@ -29,7 +29,7 @@ Sent by Tami on 2026-12-15. None studied yet: the cloud machine could not downlo
 
 - "So you want to land your first LinkedIn brand partnership". Needs a visual style that clearly marks it as its own series, possibly in the spirit of a talent-show title ("So You Think You Can Dance"). Take the energy only, not that show's logo or artwork.
 - Title-card directions shown 2026-12-15: `series/so-you-want-to/boards/title_card_board_v3.png` (A Stage, B Marquee, C Paper). All three rejected.
-- Round 2 shown 2026-12-15, built from her site's design language: `series/so-you-want-to/boards/title_card_board_v5.png` (A The audition number, B The playbill, C The ticket). No pick yet.
+- Round 2 shown 2026-12-15, built from her site's design language: `series/so-you-want-to/boards/title_card_board_v5.png` (A The audition number, B The playbill, C The ticket). All three rejected.
 
 ## Fonts
 
@@ -54,4 +54,7 @@ Nothing yet.
 ## Rejected
 
 - 2026-12-15: all three title-card directions in `series/so-you-want-to/boards/title_card_board_v3.png` (A Stage, B Marquee, C Paper). Tami: "NONE OF THESE - THESE ARE SO boring - not me at all".
+- 2026-12-15: all three round-2 title cards in `series/so-you-want-to/boards/title_card_board_v5.png` (A The audition number, B The playbill, C The ticket). Tami: "Still not me".
+  - What this rules out: her website's design language (Cormorant Garamond + script word + paper grain) does not carry over to her video look by default. Do not design another round without visual references from Tami.
+- Round 1 note:
   - Claude's read, not Tami's words: they were generic poster layouts (heavy condensed sans, gradient, pill chip) made with no reference to her own design language. Start from her site's look instead: cream paper with grain, colour blocks, Cormorant Garamond headlines with one script word, tilted numbered cards, tracked-caps labels.
