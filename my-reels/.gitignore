@@ -1,0 +1,18 @@
+# Footage and renders stay out of git. Rules, taste notes and stills are saved.
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.heic
+footage/**
+!footage/**/
+!footage/**/.gitkeep
+reels/*/pieces/
+reels/*/roughs/
+reels/*/final/
